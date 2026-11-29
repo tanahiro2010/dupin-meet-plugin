@@ -1,0 +1,23 @@
+{
+  "name": "meet",
+  "version": "0.1.0",
+  "description": "dupin meet plugin",
+  "keywords": [
+    "dupin"
+  ],
+  "homepage": "https://github.com/tanahiro2010/dupin-meet-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/tanahiro2010/dupin-meet-plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanahiro2010/dupin-meet-plugin.git"
+  },
+  "license": "MIT",
+  "author": "tanahiro2010",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
